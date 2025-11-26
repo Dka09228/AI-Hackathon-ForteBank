@@ -1,0 +1,22 @@
+# API Configuration
+
+api:
+  title: "Fraud Detection API"
+  description: "Real-time fraud detection for mobile banking"
+  version: "1.0.0"
+  host: "0.0.0.0"
+  port: 8000
+
+model:
+  path: "models/fraud_model_cv.pkl"
+  metadata_path: "models/model_metadata.json"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+risk_levels:
+  critical: 0.8
+  high: 0.6
+  medium: 0.4
+  low: 0.0
